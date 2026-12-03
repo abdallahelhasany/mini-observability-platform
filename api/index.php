@@ -29,6 +29,12 @@ foreach ($defaults as $key => $value) {
     }
 }
 
+// The cache maintenance store defaults to the (missing) database cache table,
+// so always use the file driver on serverless regardless of env overrides.
+putenv('APP_MAINTENANCE_DRIVER=file');
+$_SERVER['APP_MAINTENANCE_DRIVER'] = 'file';
+$_ENV['APP_MAINTENANCE_DRIVER'] = 'file';
+
 require __DIR__ . '/../vendor/autoload.php';
 
 // Vercel sits behind a proxy; mark the request as HTTPS so Laravel
