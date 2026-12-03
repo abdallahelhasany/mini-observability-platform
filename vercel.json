@@ -36,7 +36,7 @@
     "DB_CONNECTION": "sqlite",
     "DB_DATABASE": "/tmp/database.sqlite",
     "VIEW_COMPILED_PATH": "/tmp/storage/framework/views",
-    "APP_URL": "APP_URL_PLACEHOLDER",
+    "APP_URL": "https://mini-observability-platform-abdallah-elhasanys-projects.vercel.app",
     "SESSION_SECURE_COOKIE": "true"
   }
 }
