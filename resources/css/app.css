@@ -139,3 +139,8 @@ svg.chart text { font-family: Inter, sans-serif; font-size: 11px; fill: var(--mu
     .form-row { grid-template-columns: 1fr; }
     .btn, button { min-height: 40px; }
 }
+
+/* Mobile nav: take a full-width row of its own so links are never squeezed or clipped */
+@media (max-width: 640px) {
+    .topbar-inner .nav { order: 3; flex-basis: 100%; overflow-x: auto; }
+}
