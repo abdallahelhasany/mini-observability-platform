@@ -134,8 +134,6 @@ svg.chart text { font-family: Inter, sans-serif; font-size: 11px; fill: var(--mu
     .page { padding: 24px 16px 40px; }
     .footer { padding: 8px 16px 32px; }
     .table-wrap { margin: 0; }
-    table { display: block; overflow-x: auto; }
-    td, th, code { overflow-wrap: anywhere; }
     .form-row { grid-template-columns: 1fr; }
     .btn, button { min-height: 40px; }
 }
