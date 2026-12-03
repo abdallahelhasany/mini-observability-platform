@@ -123,3 +123,19 @@ svg.chart text { font-family: Inter, sans-serif; font-size: 11px; fill: var(--mu
 .errorpage { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
 .errorpage .card { max-width: 460px; text-align: center; }
 .errorpage .code { font-size: 56px; font-weight: 600; color: var(--brand); letter-spacing: -0.02em; }
+
+/* Mobile (phone widths): no sideways page scroll, nav wraps, tables scroll in place */
+@media (max-width: 640px) {
+    html, body { overflow-x: hidden; }
+    .topbar-inner { padding: 10px 16px; gap: 8px 16px; }
+    .nav { flex-wrap: wrap; gap: 2px 4px; }
+    .nav a { padding: 8px 10px; min-height: 40px; box-sizing: border-box; }
+    .who { margin-left: 0; }
+    .page { padding: 24px 16px 40px; }
+    .footer { padding: 8px 16px 32px; }
+    .table-wrap { margin: 0; }
+    table { display: block; overflow-x: auto; }
+    td, th, code { overflow-wrap: anywhere; }
+    .form-row { grid-template-columns: 1fr; }
+    .btn, button { min-height: 40px; }
+}
